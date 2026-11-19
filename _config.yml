@@ -4,6 +4,12 @@ email: gherardo.varando@gmail.com
   
 destination: _site/web/
 
+# repo files that should not be published
+exclude:
+  - GEMINI.md
+  - README.md
+  - LICENSE
+
 baseurl: "/varando" # the subpath of your site, e.g. /blog
 url: "https://www.uv.es" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  gherardovarando
