@@ -31,6 +31,20 @@ collections:
     output: true
   news:
     output: true
+  thoughts:
+    output: true
+
+defaults:
+  - scope:
+      type: thoughts
+    values:
+      layout: thought
+
+## RSS feed for thoughts at /thoughts/feed.xml
+feed:
+  collections:
+    thoughts:
+      path: "/thoughts/feed.xml"
 
 ## short name of the group
 short: ""
