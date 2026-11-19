@@ -6,7 +6,7 @@ destination: _site/web/
 
 # repo files that should not be published
 exclude:
-  - GEMINI.md
+  - AGENTS.md
   - README.md
   - LICENSE
 
