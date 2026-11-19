@@ -22,7 +22,7 @@ The old repo gherardovarando/gherardovarando.github.io only redirects here. Leav
 - Plugins: `jekyll-feed`, `jekyll-seo-tag`, `jekyll-sitemap`, `jekyll-remote-theme`.
 - `baseurl: "/varando"`, `url: "https://www.uv.es"`.
 - Build output goes to `_site/web/` (git-ignored).
-- `AGENTS.md`, `README.md` and `LICENSE` are excluded from the built site in `_config.yml`.
+- `CLAUDE.md`, `README.md` and `LICENSE` are excluded from the built site in `_config.yml`.
 
 ## Build
 
