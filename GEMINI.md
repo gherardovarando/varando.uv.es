@@ -46,6 +46,8 @@ Note: The site is configured with `baseurl: "/varando"`, so local testing should
    ```
 3. Add `published: false` to keep a draft out of the built site.
 
+Posts are written by Gherardo. When formatting them, fix spelling only: never change, add or remove words.
+
 The list is at `thoughts.html`, the RSS feed at `thoughts/feed.xml`.
 
 ### Updating Publications
