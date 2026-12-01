@@ -7,7 +7,7 @@ The old repo gherardovarando/gherardovarando.github.io only redirects here. Leav
 ## Rules
 
 - Ask Gherardo before every push. No force-push, no history rewriting.
-- Never publish, deploy or upload the site yourself. How the built site reaches www.uv.es is not documented here: ask him.
+- Deploy only with Gherardo's yes (the one exception is under "CV"). See "Deploy" for how.
 - Never send anything outside (mail, issues, PRs, external services) without his yes.
 - The site is public. No private data, and no unpublished work without his yes.
 - Publication entries and dates must be checked against the real paper (DOI, arXiv, journal page). Never invent them.
@@ -33,6 +33,26 @@ Standard commands:
 
 On the VM `varando` Ruby lives in a micromamba env called `jekyll`, with gems in `~/.local/share/bundle`.
 Use the wrapper instead of `bundle`: `jbundle exec jekyll build`.
+
+## Deploy
+
+The live site www.uv.es/varando is the folder `web` on UV DISCO. On the VM `varando` it is the rclone
+WebDAV remote `disco:web`, also mounted at `~/disco/web/` (systemd user service `rclone-disco`).
+Whatever is written there is public at once.
+
+1. Before deploying, compare the live folder with a fresh build. The site was once deployed from
+   outside git, so look for live content that isn't in the repo:
+   `rclone check _site/web disco:web --download --combined -`
+2. Build, then copy: `rclone copy _site/web disco:web --ignore-times`.
+   `--ignore-times` matters: `feed.xml`, `sitemap.xml` and `thoughts/feed.xml` change content but not size.
+3. Check again with the `rclone check` command above (no lines should start with `*`, `+` or `-`),
+   and check the pages with `curl` on https://www.uv.es/varando/.
+4. `rclone copy` never deletes. Delete stale files on the live site only with Gherardo's yes
+   (`rclone deletefile disco:web/<path>`).
+
+Leave the other folders on DISCO alone (`cloud`, `pgm2026`, `probabilities`, ...).
+If the mount hangs: `systemctl --user restart rclone-disco`; if it says "already mounted":
+`systemctl --user stop rclone-disco; fusermount3 -uz ~/disco; systemctl --user start rclone-disco`.
 
 ## Structure
 
