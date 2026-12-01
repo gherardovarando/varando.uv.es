@@ -85,6 +85,11 @@ Check every entry against the paper itself.
 The CV is kept elsewhere. Don't edit it here.
 Only copy a finished PDF to `pdf/cv_gherardo_varando.pdf` when Gherardo asks.
 
+Standing exception (Gherardo, 2026-12-01): when the `cv` agent asks to publish an updated
+`~/ownCloud/cv/cv_public.pdf`, copy, commit, push and deploy it without asking him first, then tell him.
+This covers only that file (the public version, without phone number) going to `pdf/cv_gherardo_varando.pdf`.
+Any other file, or anything else in the same request, still needs his yes.
+
 ## Conventions
 
 - News and thoughts file names must start with an ISO date (`YYYY-MM-DD`).
