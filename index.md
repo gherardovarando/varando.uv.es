@@ -4,12 +4,10 @@ title: Gherardo Varando
 weight: 1
 ---
 
-{% include image.html width="300px" file="images/me.JPG" %}
+{% include image.html width="300px" file="images/me_2025.webp" %}
 
 I am an assistant professor (ayudante doctor) at Universitat de València,
-in the [Department of Statistics and Operational Research](https://www.uv.es/uvweb/statistics-operational-research-department/en/department-statistics-operational-research-1285857926292.html)
-and a researcher in the 
-[Image and Signal Processing Group](https://www.isp.uv.es).
+in the [Department of Statistics and Operational Research](https://www.uv.es/uvweb/statistics-operational-research-department/en/department-statistics-operational-research-1285857926292.html).
 
 [Teaching at UV](https://www.uv.es/uvweb/universitat/ca/fitxa-persona-1285950309813.html?p2=varando)
 
