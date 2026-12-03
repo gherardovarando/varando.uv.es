@@ -13,15 +13,15 @@ weight: 4
   R package to estimate sparse Lyapunov parametrization of covariance matrices 
 
 - [gmat](https://github.com/irenecrsn/gmat) (Authors: I. Cordoba and G. Varando)
-  R package to generate graphically constrained matrices.[![Build Status](https://travis-ci.org/irenecrsn/gmat.svg?branch=master)](https://travis-ci.org/irenecrsn/gmat)
+  R package to generate graphically constrained matrices.
 
 - [stagedtrees](https://github.com/gherardovarando/stagedtrees) 
-  R package for staged event trees [![Build Status](https://travis-ci.com/gherardovarando/stagedtrees.svg?branch=master)](https://travis-ci.com/gherardovarando/stagedtrees) 
+  R package for staged event trees
 
 
 #### Leaflet plugins and map visualization 
 
-- [map-viewer](https://atom.io/packages/map-viewer) an Atom package for 
+- [map-viewer](https://github.com/gherardovarando/map-viewer) an Atom package for 
 visualizing [map.json](https://github.com/gherardovarando/map.schema.json) file.
 
 - [leaflet-map-builder](https://github.com/gherardovarando/leaflet-map-builder)
@@ -69,7 +69,7 @@ extensions:
 - regionstatextension
 
 Hopefully in the (distant) future, almost all capabilities of MultiMap will be 
-replicated by the [map-viewer](https://atom.io/packages/map-viewer) atom package.
+replicated by the [map-viewer](https://github.com/gherardovarando/map-viewer) atom package.
 
 #### R packages
 
@@ -94,7 +94,7 @@ replicated by the [map-viewer](https://atom.io/packages/map-viewer) atom package
 
 #### Node modules
 
-- [simple.graphs.js](https://github.com/gherardovarando/graphs.js) [![Build Status](https://travis-ci.com/gherardovarando/graphs.js.svg?branch=master)](https://travis-ci.com/gherardovarando/graphs.js)
+- [simple.graphs.js](https://github.com/gherardovarando/graphs.js)
 [![npm version](https://badge.fury.io/js/simple.graphs.js.svg)](https://badge.fury.io/js/simple.graphs.js)
 A simple simple graph utility in js 
 

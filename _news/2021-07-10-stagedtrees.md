@@ -1,6 +1,6 @@
 ---
 layout: default
-title:  "stagedtree v2.2.0"
+title:  "stagedtrees v2.2.0"
 ---
 
 A new minor version of the `stagedtrees` package is available 
