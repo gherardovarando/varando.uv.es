@@ -40,11 +40,13 @@ defaults:
     values:
       layout: thought
 
-## RSS feed for thoughts at /thoughts/feed.xml
+## RSS feeds for thoughts and news
 feed:
   collections:
     thoughts:
       path: "/thoughts/feed.xml"
+    news:
+      path: "/news/feed.xml"
 
 ## short name of the group
 short: ""
@@ -65,11 +67,13 @@ links:
     - name: arXiv
       url: https://arxiv.org/a/varando_g_1.html
     - name: dblp
-      url: https://dblp1.uni-trier.de/pers/hd/v/Varando:Gherardo
+      url: https://dblp.org/pers/hd/v/Varando:Gherardo
     - name: Scholar
       url: https://scholar.google.es/citations?user=ALjiTg0AAAAJ
     - name: ORCID
       url: https://orcid.org/0000-0002-6708-1103
+    - name: OpenAlex
+      url: https://openalex.org/authors/A5032347395
     - name: github
       url: https://github.com/gherardovarando
     - name: UV
