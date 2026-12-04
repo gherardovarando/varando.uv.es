@@ -17,6 +17,7 @@ github_username:  gherardovarando
 plugins:
  - jekyll-feed
  - jekyll-seo-tag
+ - jekyll-scholar
 
 ### defined for web-group-theme
 remote_theme: gherardovarando/web-group-theme
@@ -54,6 +55,13 @@ short: ""
 institution:
         name: Universitat de València 
         link: https://www.uv.es/
+
+## static publication list (theme include biblio-scholar.html)
+scholar:
+  source: ./bibtex
+  bibliography: bibtex_gherardovarando.bib
+  sort_by: year,month
+  order: descending
 
 ## list here the path of bib files     
 bibfiles: 

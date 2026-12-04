@@ -19,7 +19,7 @@ The old repo gherardovarando/gherardovarando.github.io only redirects here. Leav
 - Jekyll 4.4 (see `Gemfile` and `Gemfile.lock`).
 - Theme: `gherardovarando/web-group-theme`, loaded with `jekyll-remote-theme`.
   Theme changes go in that repo, not here. Ask before pushing to it.
-- Plugins: `jekyll-feed`, `jekyll-seo-tag`, `jekyll-sitemap`, `jekyll-remote-theme`.
+- Plugins: `jekyll-feed`, `jekyll-seo-tag`, `jekyll-sitemap`, `jekyll-remote-theme`, `jekyll-scholar` (publication list).
 - `baseurl: "/varando"`, `url: "https://www.uv.es"`.
 - Build output goes to `_site/web/` (git-ignored).
 - `CLAUDE.md`, `README.md` and `LICENSE` are excluded from the built site in `_config.yml`.
@@ -60,7 +60,7 @@ If the mount hangs: `systemctl --user restart rclone-disco`; if it says "already
 - `_news/`: news items.
 - `_thoughts/`: short posts by Gherardo.
 - `_layouts/thought.html`: layout for one post (title, date, text).
-- `bibtex/bibtex_gherardovarando.bib`: publications. The theme renders them in the browser with bibtex-js.
+- `bibtex/bibtex_gherardovarando.bib`: publications. jekyll-scholar renders them at build time (theme include `biblio-scholar.html`).
 - `pdf/`: papers, slides and the CV (`cv_gherardo_varando.pdf`).
 - `images/`: images.
 
@@ -97,7 +97,7 @@ The list is at `thoughts.html`, the RSS feed at `thoughts/feed.xml`.
 
 ## Publications
 
-Edit `bibtex/bibtex_gherardovarando.bib`. The theme renders it.
+Edit `bibtex/bibtex_gherardovarando.bib`. jekyll-scholar renders it at build time.
 Check every entry against the paper itself.
 
 ## CV
