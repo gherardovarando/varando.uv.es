@@ -21,3 +21,6 @@ Email: [gherardo.varando@uv.es](mailto:gherardo.varando@uv.es)
 - staged event trees and chain event graphs
 - causality and causal discovery from spatio-temporal data
 - applications for the Earth sciences
+
+For a complete list of my publications, see the [research page]({{ '/research.html' | relative_url }}).
+My public code is on [GitHub](https://github.com/gherardovarando).
