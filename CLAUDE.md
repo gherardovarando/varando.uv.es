@@ -56,7 +56,7 @@ If the mount hangs: `systemctl --user restart rclone-disco`; if it says "already
 
 ## Structure
 
-- `index.md`, `research.md`, `code.md`, `thoughts.md`: main pages. Menu order follows `weight`.
+- `index.md`, `research.md`, `thoughts.md`: main pages (code is on GitHub, linked in the top bar). Menu order follows `weight`.
 - `_news/`: news items.
 - `_thoughts/`: short posts by Gherardo.
 - `_layouts/thought.html`: layout for one post (title, date, text).
