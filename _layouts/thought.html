@@ -2,6 +2,11 @@
 layout: default
 ---
 
+<div class="thought-series" style="color: gray; font-size: 0.9em;">
+{% capture intro %}{% include thoughts-intro.md post=true %}{% endcapture %}{{ intro | markdownify }}
+</div>
+<hr>
+
 <h1>{{ page.title }}</h1>
 <p class="thought-date">{{ page.date | date: "%-d %B %Y" }}</p>
 
