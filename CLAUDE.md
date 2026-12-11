@@ -93,6 +93,17 @@ title: "Your title"
 First paragraph: shown as the excerpt on the thoughts page.
 ```
 Add `published: false` to keep a draft out of the built site.
+
+References: he writes a note like "(cite The Slow Professor)". Replace it with an author-year link to the list,
+e.g. `([Berg and Seeber, 2016](#refs))`, and add a list at the end of the post:
+```markdown
+<a id="refs"></a>
+**References**
+
+- Maggie Berg and Barbara K. Seeber. *The Slow Professor: Challenging the Culture of Speed in the Academy*. University of Toronto Press, 2016. [link](https://...)
+```
+Plain Markdown, no jekyll-scholar. Take every entry from the real source (publisher page, DOI, arXiv) and link it there.
+If a note is ambiguous, ask. Show him the list with the page.
 The list is at `thoughts.html`, the RSS feed at `thoughts/feed.xml`.
 
 ## Publications
